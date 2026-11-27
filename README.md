@@ -30,7 +30,8 @@
 
 | 🎯 About Me | 🚀 Featured Projects |
 | :--- | :--- |
-| 🔭 **Current Project:** Building [`JavaQ`]([https://github.com/Schlaffer-Benjamin/JQ]) - LinQ for Java<br><br>🌱 **Learning:** TypeScript, Node.js, Prisma, Web Architecture<br><br>💡 **Philosophy:** I learn best by tackling real projects with zero prior knowledge<br><br>🎮 **When not coding:** Gaming, exploring new tech, drinking coffee ☕<br><br><sub>*"Code is art. Every line tells a story."*</sub> | **[TridevShell](https://github.com/Schlaffer-Benjamin/TridevShell)**<br><br>Main project in active development. A feature-rich shell application built with modern technologies.<br><br>📌 **Status:** 🔴 *In Progress*<br><br><br>*(More projects coming soon...)* |
+| 🔭 **Current Project:** Building [`JavaQ`]([https://github.com/Schlaffer-Benjamin/JQ]) - LinQ for Java<br><br>🌱 **Learning:** TypeScript, Node.js, Prisma, Web Architecture<br><br>💡 **Philosophy:** I learn best by tackling real projects with zero prior knowledge<br><br>🎮 **When not coding:** Gaming, exploring new tech, drinking coffee ☕<br><br><sub>*"Code is art. Every line tells a story."*</sub> | **[JavaQ]([https://github.com/Schlaffer-Benjamin/JQ])**<br><br>Main project in active development. LinQ implementation inside java with the LinQ methods from C#
+<br><br>📌 **Status:** 🔴 *In Progress*<br><br><br>*(More projects coming soon...)* |
 
 ---
 
