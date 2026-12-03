@@ -9,7 +9,7 @@
   </h2>
   <p><strong>he/him</strong> • Junior Full-Stack Developer • Problem Solver • Tech Enthusiast</p>
   
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=4ECDC4&center=true&vCenter=true&width=900&lines=💻+Full-Stack+Developer+(C%23+%7C+TS+%7C+JS);🚀+Building+TridevShell+%26+Web+Apps;📚+Always+Learning+New+Technologies;🎯+Coffee+%2B+Code+%3D+My+Passion;🥛+Milk+Coding+is+what+I+do" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=4ECDC4&center=true&vCenter=true&width=900&lines=💻+Full-Stack+Developer+(C%23+%7C+TS+%7C+JS);🚀+Building+TridevShell+%26+Web+Apps;📚+Always+Learning+New+Technologies;🥛+Milk+%2B+Coding+is+what+I+do" alt="Typing SVG" />
 </div>
 
 ---
